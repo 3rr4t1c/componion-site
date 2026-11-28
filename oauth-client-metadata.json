@@ -1,0 +1,12 @@
+{
+  "client_id": "https://3rr4t1c.github.io/componion-site/oauth-client-metadata.json",
+  "client_name": "CompOnion",
+  "client_uri": "https://3rr4t1c.github.io/componion-site",
+  "redirect_uris": ["io.github.3rr4t1c:/auth/callback"],
+  "scope": "atproto transition:generic",
+  "token_endpoint_auth_method": "none",
+  "response_types": ["code"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "application_type": "native",
+  "dpop_bound_access_tokens": true
+}
